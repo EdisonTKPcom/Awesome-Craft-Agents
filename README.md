@@ -2,11 +2,11 @@
 
 # Awesome Craft Agents [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of open-source chat apps, coding agents, code editors, self-hosted agent bots, agent tools for computer use and scraping, security agents, workflow automation and image-generation UIs.
+> A curated list of open-source chat apps, coding agents, code editors, self-hosted agent bots, multi-agent orchestration, agent tools for computer use and scraping, security agents, workflow automation and image-generation UIs.
 
-![Tools](https://img.shields.io/badge/tools-35-6366f1?style=for-the-badge)
-[![Categories](https://img.shields.io/badge/categories-8-0ea5e9?style=for-the-badge)](#contents)
-[![Combined stars](https://img.shields.io/badge/combined_stars-2.77M-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
+![Tools](https://img.shields.io/badge/tools-40-6366f1?style=for-the-badge)
+[![Categories](https://img.shields.io/badge/categories-9-0ea5e9?style=for-the-badge)](#contents)
+[![Combined stars](https://img.shields.io/badge/combined_stars-2.98M-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
 [![Stars](https://img.shields.io/github/stars/EdisonTKPcom/Awesome-Craft-Agents?style=for-the-badge&color=22c55e)](https://github.com/EdisonTKPcom/Awesome-Craft-Agents/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/EdisonTKPcom/Awesome-Craft-Agents?style=for-the-badge&color=ec4899)](https://github.com/EdisonTKPcom/Awesome-Craft-Agents/commits/main)
 
@@ -23,6 +23,7 @@ These tools can look like commercial chat apps, coding assistants or workflow pr
 - [Coding agents](#coding-agents)
 - [Editors](#editors)
 - [Agent bots](#agent-bots)
+- [Multi-agent orchestration](#multi-agent-orchestration)
 - [Agent tools and computer use](#agent-tools-and-computer-use)
 - [Security agents](#security-agents)
 - [Workflow automation](#workflow-automation)
@@ -35,18 +36,18 @@ These tools can look like commercial chat apps, coding assistants or workflow pr
 
 <table>
 <tr>
-<td align="center"><h2>35</h2>listed projects</td>
-<td align="center"><h2>8</h2>categories</td>
-<td align="center"><h2>2.77M</h2>combined GitHub stars</td>
-<td align="center"><h2>478.0k</h2>combined forks</td>
-<td align="center"><h2>32/35</h2>pushed in the last 30 days</td>
+<td align="center"><h2>40</h2>listed projects</td>
+<td align="center"><h2>9</h2>categories</td>
+<td align="center"><h2>2.98M</h2>combined GitHub stars</td>
+<td align="center"><h2>504.2k</h2>combined forks</td>
+<td align="center"><h2>36/40</h2>pushed in the last 30 days</td>
 <td align="center"><h2>6</h2>languages</td>
 </tr>
 </table>
 
-**FACT** (snapshot taken 2026-11-16, GitHub API): 35 listed projects, 35 of them on GitHub with public repository statistics. Official documentation and other non-GitHub entries are listed but have no stars, forks or push dates.
+**FACT** (snapshot taken 2026-11-16, GitHub API): 40 listed projects, 40 of them on GitHub with public repository statistics. Official documentation and other non-GitHub entries are listed but have no stars, forks or push dates.
 
-**ESTIMATE**: 2.77M combined GitHub stars and 478.0k combined forks, summed from those API counts on the snapshot date. Live star badges next to GitHub entries may differ.
+**ESTIMATE**: 2.98M combined GitHub stars and 504.2k combined forks, summed from those API counts on the snapshot date. Live star badges next to GitHub entries may differ.
 
 ### 🏆 Leaderboard
 
@@ -59,9 +60,9 @@ These tools can look like commercial chat apps, coding assistants or workflow pr
 <tr><td align="center">5</td><td><b>AutoGPT</b></td><td>Agent platform</td><td align="right">188.0k</td><td><code>██████████</code></td></tr>
 <tr><td align="center">6</td><td><b>ComfyUI</b></td><td>Image and video UI</td><td align="right">146.9k</td><td><code>███████</code></td></tr>
 <tr><td align="center">7</td><td><b>Codex CLI</b></td><td>CLI coding agent</td><td align="right">135.3k</td><td><code>███████</code></td></tr>
-<tr><td align="center">8</td><td><b>Scrapling</b></td><td>Web scraping framework</td><td align="right">103.3k</td><td><code>█████</code></td></tr>
-<tr><td align="center">9</td><td><b>Zed</b></td><td>Code editor</td><td align="right">95.1k</td><td><code>█████</code></td></tr>
-<tr><td align="center">10</td><td><b>OpenHands</b></td><td>Software agent</td><td align="right">93.5k</td><td><code>█████</code></td></tr>
+<tr><td align="center">8</td><td><b>Paperclip</b></td><td>Multi-agent orchestration</td><td align="right">114.3k</td><td><code>██████</code></td></tr>
+<tr><td align="center">9</td><td><b>Scrapling</b></td><td>Web scraping framework</td><td align="right">103.3k</td><td><code>█████</code></td></tr>
+<tr><td align="center">10</td><td><b>Zed</b></td><td>Code editor</td><td align="right">95.1k</td><td><code>█████</code></td></tr>
 </table>
 
 
@@ -74,7 +75,8 @@ pie showData
     "Coding agents" : 744104
     "Editors" : 95088
     "Agent bots" : 949322
-    "Agent tools and computer use" : 127500
+    "Multi-agent orchestration" : 130494
+    "Agent tools and computer use" : 211026
     "Security agents" : 34220
     "Workflow automation" : 278534
     "Image and video generation UIs" : 237311
@@ -82,7 +84,7 @@ pie showData
 
 ### Licences
 
-![Apache-2.0](https://img.shields.io/badge/Apache--2.0-12-64748b?style=flat-square) ![MIT](https://img.shields.io/badge/MIT-10-64748b?style=flat-square) ![Custom](https://img.shields.io/badge/Custom-8-64748b?style=flat-square) ![AGPL-3.0](https://img.shields.io/badge/AGPL--3.0-2-64748b?style=flat-square) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-2-64748b?style=flat-square) ![BSD-3-Clause](https://img.shields.io/badge/BSD--3--Clause-1-64748b?style=flat-square)
+![Apache-2.0](https://img.shields.io/badge/Apache--2.0-12-64748b?style=flat-square) ![MIT](https://img.shields.io/badge/MIT-15-64748b?style=flat-square) ![Custom](https://img.shields.io/badge/Custom-8-64748b?style=flat-square) ![AGPL-3.0](https://img.shields.io/badge/AGPL--3.0-2-64748b?style=flat-square) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-2-64748b?style=flat-square) ![BSD-3-Clause](https://img.shields.io/badge/BSD--3--Clause-1-64748b?style=flat-square)
 
 "Custom" or "None" means GitHub could not match a standard SPDX licence, often because of extra terms or an undeclared licence. Read the project licence before you use it commercially.
 
@@ -122,10 +124,18 @@ pie showData
 - [Letta](https://github.com/letta-ai/letta) - A platform for stateful agents with long-term memory, formerly MemGPT. The project README may point current development at a companion repository such as letta-ai/letta-code; confirm the source tree you deploy. It can connect to channels such as Slack, Telegram and Discord. ![Stars](https://img.shields.io/github/stars/letta-ai/letta?style=flat-square&label=%E2%AD%90)
 - [OpenClaw](https://github.com/openclaw/openclaw) - A self-hosted personal assistant, formerly known as Moltbot and Clawdbot, that meets you in messaging channels such as Telegram, Discord, Slack and WhatsApp. It is MIT-licensed. Giving an always-on agent access to chats, files or credentials has real security implications; review the project guidance before connecting accounts. ![Stars](https://img.shields.io/github/stars/openclaw/openclaw?style=flat-square&label=%E2%AD%90)
 
+## Multi-agent orchestration
+
+- [Hermes Workspace](https://github.com/outsourc-e/hermes-workspace) - A web workspace for Hermes Agent with chat, files, memory, skills, a terminal and a Swarm Mode that runs many Hermes workers under one orchestrator. MIT. The default branch last had a commit on 2026-08-22. ![Stars](https://img.shields.io/github/stars/outsourc-e/hermes-workspace?style=flat-square&label=%E2%AD%90)
+- [Orkas](https://github.com/Orkas-AI/Orkas) - An open-source, local-first desktop app for macOS and Windows in which a Commander turns a goal into to-dos and coordinates 16 built-in specialist agents plus Claude Code, Codex, OpenCode, OpenClaw and Hermes Agent. MIT. The app is free; it also offers optional built-in-model credits, or you can use your own API keys or a local OpenAI-compatible endpoint. ![Stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=flat-square&label=%E2%AD%90)
+- [Paperclip](https://github.com/paperclipai/paperclip) - An open-source Node.js server and React UI for orchestrating a team of AI agents: assign goals, set org charts, budgets and permissions, and track work and costs from one dashboard, with a choice of models and harnesses per agent. MIT. ![Stars](https://img.shields.io/github/stars/paperclipai/paperclip?style=flat-square&label=%E2%AD%90)
+
 ## Agent tools and computer use
 
 - [agent-desktop](https://github.com/vercel-labs/agent-desktop) - A CLI and C library that lets an AI agent see and operate desktop apps on macOS, Windows and Linux through the OS accessibility tree, returning JSON with a ref for each element instead of using screenshots or pixel matching. It has no model inside, and it can also run as an MCP server. Apache-2.0. Its documentation says to treat it like a shell for the signed-in user and to keep action confirmations on. ![Stars](https://img.shields.io/github/stars/vercel-labs/agent-desktop?style=flat-square&label=%E2%AD%90)
+- [CodeGraph](https://github.com/colbymchenry/codegraph) - A local, pre-indexed code knowledge graph that updates itself when the code changes, so coding agents can look up the right context. The README lists support for Claude Code, Cursor, Codex, OpenCode, Hermes Agent, Gemini, Antigravity, Kiro, GitHub Copilot and others. MIT. ![Stars](https://img.shields.io/github/stars/colbymchenry/codegraph?style=flat-square&label=%E2%AD%90)
 - [Scrapling](https://github.com/D4Vinci/Scrapling) - A Python web-scraping framework that combines HTTP requests, stealth browsers, parsing and concurrent crawling with exports, usable from Python, the terminal, or an AI agent through its MCP server and Agent Skill. BSD-3-Clause. Check each site's terms before scraping it. ![Stars](https://img.shields.io/github/stars/D4Vinci/Scrapling?style=flat-square&label=%E2%AD%90)
+- [Tokscale](https://github.com/junhoyeo/tokscale) - A command-line tool and dashboard for tracking token usage and costs across AI coding agents. MIT. ![Stars](https://img.shields.io/github/stars/junhoyeo/tokscale?style=flat-square&label=%E2%AD%90)
 
 ## Security agents
 
