@@ -4,7 +4,7 @@
 
 > A curated list of open-source chat apps, coding agents, self-hosted agent bots, workflow automation and image-generation UIs.
 
-![Tools](https://img.shields.io/badge/tools-27-6366f1?style=for-the-badge)
+![Tools](https://img.shields.io/badge/tools-29-6366f1?style=for-the-badge)
 [![Categories](https://img.shields.io/badge/categories-5-0ea5e9?style=for-the-badge)](#contents)
 [![Combined stars](https://img.shields.io/badge/combined_stars-2.44M-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
 [![Stars](https://img.shields.io/github/stars/EdisonTKPcom/Awesome-Craft-Agents?style=for-the-badge&color=22c55e)](https://github.com/EdisonTKPcom/Awesome-Craft-Agents/stargazers)
@@ -32,16 +32,16 @@ These tools can look like commercial chat apps, coding assistants or workflow pr
 
 <table>
 <tr>
-<td align="center"><h2>27</h2>listed projects</td>
+<td align="center"><h2>29</h2>listed projects</td>
 <td align="center"><h2>5</h2>categories</td>
 <td align="center"><h2>2.44M</h2>combined GitHub stars</td>
 <td align="center"><h2>436.3k</h2>combined forks</td>
-<td align="center"><h2>24/27</h2>pushed in the last 30 days</td>
+<td align="center"><h2>26/29</h2>pushed in the last 30 days</td>
 <td align="center"><h2>4</h2>languages</td>
 </tr>
 </table>
 
-**FACT** (snapshot taken 2026-11-15, GitHub API): 27 listed projects, 27 of them on GitHub with public repository statistics. Official documentation and other non-GitHub entries are listed but have no stars, forks or push dates.
+**FACT** (snapshot taken 2026-11-16, GitHub API): 29 listed projects, 29 of them on GitHub with public repository statistics. Official documentation and other non-GitHub entries are listed but have no stars, forks or push dates.
 
 **ESTIMATE**: 2.44M combined GitHub stars and 436.3k combined forks, summed from those API counts on the snapshot date. Live star badges next to GitHub entries may differ.
 
@@ -68,7 +68,7 @@ These tools can look like commercial chat apps, coding assistants or workflow pr
 pie showData
     title Combined GitHub stars by category
     "Chat apps" : 300234
-    "Coding agents" : 670653
+    "Coding agents" : 670755
     "Agent bots" : 949322
     "Workflow automation" : 278534
     "Image and video generation UIs" : 237311
@@ -76,7 +76,7 @@ pie showData
 
 ### Licences
 
-![Apache-2.0](https://img.shields.io/badge/Apache--2.0-9-64748b?style=flat-square) ![MIT](https://img.shields.io/badge/MIT-7-64748b?style=flat-square) ![Custom](https://img.shields.io/badge/Custom-7-64748b?style=flat-square) ![AGPL-3.0](https://img.shields.io/badge/AGPL--3.0-2-64748b?style=flat-square) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-2-64748b?style=flat-square)
+![Apache-2.0](https://img.shields.io/badge/Apache--2.0-10-64748b?style=flat-square) ![MIT](https://img.shields.io/badge/MIT-8-64748b?style=flat-square) ![Custom](https://img.shields.io/badge/Custom-7-64748b?style=flat-square) ![AGPL-3.0](https://img.shields.io/badge/AGPL--3.0-2-64748b?style=flat-square) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-2-64748b?style=flat-square)
 
 "Custom" or "None" means GitHub could not match a standard SPDX licence, often because of extra terms or an undeclared licence. Read the project licence before you use it commercially.
 
@@ -91,6 +91,7 @@ pie showData
 ## Coding agents
 
 - [Aider](https://github.com/Aider-AI/aider) - A command-line coding agent that edits a local Git repository with the help of an LLM. ![Stars](https://img.shields.io/github/stars/Aider-AI/aider?style=flat-square&label=%E2%AD%90)
+- [Antigravity Orchestrator](https://github.com/evilspyboy/antigravity-orchestrator) - A VS Code and Antigravity IDE extension with a native MCP server that coordinates Google Stitch interface drafts and Google Jules coding sessions across multiple repositories, with session, pull-request and git-diff dashboards. Apache-2.0. The author describes it as a work in progress and notes that Google is sunsetting Jules at the end of 2026; the author's successor project is [The Council of Reeds](https://github.com/evilspyboy/CoR), which has no declared licence on GitHub. ![Stars](https://img.shields.io/github/stars/evilspyboy/antigravity-orchestrator?style=flat-square&label=%E2%AD%90)
 - [Cline](https://github.com/cline/cline) - An open-source coding agent that runs in the editor and can edit files, run commands and use tools. Confirm the current licence in the repository. ![Stars](https://img.shields.io/github/stars/cline/cline?style=flat-square&label=%E2%AD%90)
 - [Codex CLI](https://github.com/openai/codex) - OpenAI Codex CLI, an open-source command-line coding agent. Confirm the current repository licence and any model-service terms before use. ![Stars](https://img.shields.io/github/stars/openai/codex?style=flat-square&label=%E2%AD%90)
 - [Continue](https://github.com/continuedev/continue) - An open-source IDE extension for inline and chat-based coding assistance with local or hosted models. ![Stars](https://img.shields.io/github/stars/continuedev/continue?style=flat-square&label=%E2%AD%90)
