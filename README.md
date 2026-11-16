@@ -2,11 +2,11 @@
 
 # Awesome Craft Agents [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of open-source chat apps, coding agents, self-hosted agent bots, workflow automation and image-generation UIs.
+> A curated list of open-source chat apps, coding agents, code editors, self-hosted agent bots, agent tools for computer use and scraping, workflow automation and image-generation UIs.
 
-![Tools](https://img.shields.io/badge/tools-29-6366f1?style=for-the-badge)
-[![Categories](https://img.shields.io/badge/categories-5-0ea5e9?style=for-the-badge)](#contents)
-[![Combined stars](https://img.shields.io/badge/combined_stars-2.44M-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
+![Tools](https://img.shields.io/badge/tools-34-6366f1?style=for-the-badge)
+[![Categories](https://img.shields.io/badge/categories-7-0ea5e9?style=for-the-badge)](#contents)
+[![Combined stars](https://img.shields.io/badge/combined_stars-2.73M-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
 [![Stars](https://img.shields.io/github/stars/EdisonTKPcom/Awesome-Craft-Agents?style=for-the-badge&color=22c55e)](https://github.com/EdisonTKPcom/Awesome-Craft-Agents/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/EdisonTKPcom/Awesome-Craft-Agents?style=for-the-badge&color=ec4899)](https://github.com/EdisonTKPcom/Awesome-Craft-Agents/commits/main)
 
@@ -21,7 +21,9 @@ These tools can look like commercial chat apps, coding assistants or workflow pr
 - [Dashboard](#dashboard)
 - [Chat apps](#chat-apps)
 - [Coding agents](#coding-agents)
+- [Editors](#editors)
 - [Agent bots](#agent-bots)
+- [Agent tools and computer use](#agent-tools-and-computer-use)
 - [Workflow automation](#workflow-automation)
 - [Image and video generation UIs](#image-and-video-generation-uis)
 - [Related lists](#related-lists)
@@ -32,18 +34,18 @@ These tools can look like commercial chat apps, coding assistants or workflow pr
 
 <table>
 <tr>
-<td align="center"><h2>29</h2>listed projects</td>
-<td align="center"><h2>5</h2>categories</td>
-<td align="center"><h2>2.44M</h2>combined GitHub stars</td>
-<td align="center"><h2>436.3k</h2>combined forks</td>
-<td align="center"><h2>26/29</h2>pushed in the last 30 days</td>
-<td align="center"><h2>4</h2>languages</td>
+<td align="center"><h2>34</h2>listed projects</td>
+<td align="center"><h2>7</h2>categories</td>
+<td align="center"><h2>2.73M</h2>combined GitHub stars</td>
+<td align="center"><h2>472.6k</h2>combined forks</td>
+<td align="center"><h2>31/34</h2>pushed in the last 30 days</td>
+<td align="center"><h2>5</h2>languages</td>
 </tr>
 </table>
 
-**FACT** (snapshot taken 2026-11-16, GitHub API): 29 listed projects, 29 of them on GitHub with public repository statistics. Official documentation and other non-GitHub entries are listed but have no stars, forks or push dates.
+**FACT** (snapshot taken 2026-11-16, GitHub API): 34 listed projects, 34 of them on GitHub with public repository statistics. Official documentation and other non-GitHub entries are listed but have no stars, forks or push dates.
 
-**ESTIMATE**: 2.44M combined GitHub stars and 436.3k combined forks, summed from those API counts on the snapshot date. Live star badges next to GitHub entries may differ.
+**ESTIMATE**: 2.73M combined GitHub stars and 472.6k combined forks, summed from those API counts on the snapshot date. Live star badges next to GitHub entries may differ.
 
 ### 🏆 Leaderboard
 
@@ -56,9 +58,9 @@ These tools can look like commercial chat apps, coding assistants or workflow pr
 <tr><td align="center">5</td><td><b>AutoGPT</b></td><td>Agent platform</td><td align="right">188.0k</td><td><code>██████████</code></td></tr>
 <tr><td align="center">6</td><td><b>ComfyUI</b></td><td>Image and video UI</td><td align="right">146.9k</td><td><code>███████</code></td></tr>
 <tr><td align="center">7</td><td><b>Codex CLI</b></td><td>CLI coding agent</td><td align="right">135.3k</td><td><code>███████</code></td></tr>
-<tr><td align="center">8</td><td><b>OpenHands</b></td><td>Software agent</td><td align="right">93.5k</td><td><code>█████</code></td></tr>
-<tr><td align="center">9</td><td><b>LobeChat</b></td><td>Self-hosted chat UI</td><td align="right">85.5k</td><td><code>████</code></td></tr>
-<tr><td align="center">10</td><td><b>Cline</b></td><td>IDE coding agent</td><td align="right">71.6k</td><td><code>████</code></td></tr>
+<tr><td align="center">8</td><td><b>Scrapling</b></td><td>Web scraping framework</td><td align="right">103.3k</td><td><code>█████</code></td></tr>
+<tr><td align="center">9</td><td><b>Zed</b></td><td>Code editor</td><td align="right">95.1k</td><td><code>█████</code></td></tr>
+<tr><td align="center">10</td><td><b>OpenHands</b></td><td>Software agent</td><td align="right">93.5k</td><td><code>█████</code></td></tr>
 </table>
 
 
@@ -68,15 +70,17 @@ These tools can look like commercial chat apps, coding assistants or workflow pr
 pie showData
     title Combined GitHub stars by category
     "Chat apps" : 300234
-    "Coding agents" : 670755
+    "Coding agents" : 744104
+    "Editors" : 95088
     "Agent bots" : 949322
+    "Agent tools and computer use" : 127500
     "Workflow automation" : 278534
     "Image and video generation UIs" : 237311
 ```
 
 ### Licences
 
-![Apache-2.0](https://img.shields.io/badge/Apache--2.0-10-64748b?style=flat-square) ![MIT](https://img.shields.io/badge/MIT-8-64748b?style=flat-square) ![Custom](https://img.shields.io/badge/Custom-7-64748b?style=flat-square) ![AGPL-3.0](https://img.shields.io/badge/AGPL--3.0-2-64748b?style=flat-square) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-2-64748b?style=flat-square)
+![Apache-2.0](https://img.shields.io/badge/Apache--2.0-12-64748b?style=flat-square) ![MIT](https://img.shields.io/badge/MIT-9-64748b?style=flat-square) ![Custom](https://img.shields.io/badge/Custom-8-64748b?style=flat-square) ![AGPL-3.0](https://img.shields.io/badge/AGPL--3.0-2-64748b?style=flat-square) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-2-64748b?style=flat-square) ![BSD-3-Clause](https://img.shields.io/badge/BSD--3--Clause-1-64748b?style=flat-square)
 
 "Custom" or "None" means GitHub could not match a standard SPDX licence, often because of extra terms or an undeclared licence. Read the project licence before you use it commercially.
 
@@ -92,13 +96,19 @@ pie showData
 
 - [Aider](https://github.com/Aider-AI/aider) - A command-line coding agent that edits a local Git repository with the help of an LLM. ![Stars](https://img.shields.io/github/stars/Aider-AI/aider?style=flat-square&label=%E2%AD%90)
 - [Antigravity Orchestrator](https://github.com/evilspyboy/antigravity-orchestrator) - A VS Code and Antigravity IDE extension with a native MCP server that coordinates Google Stitch interface drafts and Google Jules coding sessions across multiple repositories, with session, pull-request and git-diff dashboards. Apache-2.0. The author describes it as a work in progress and notes that Google is sunsetting Jules at the end of 2026; the author's successor project is [The Council of Reeds](https://github.com/evilspyboy/CoR), which has no declared licence on GitHub. ![Stars](https://img.shields.io/github/stars/evilspyboy/antigravity-orchestrator?style=flat-square&label=%E2%AD%90)
+- [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) - A template you clone and open in Claude Code to make a game: describe it, answer one round of questions, approve a one-page brief and get a playable browser game, then change, grow and finish it with slash commands. The repository describes it as 49 agents and 72 workflow skills arranged like a game studio. Godot 4, Unity and Unreal Engine 5 projects are supported, but the README says the engine route has not yet been tested as thoroughly as the browser route. MIT. Needs Claude Code. ![Stars](https://img.shields.io/github/stars/Donchitos/Claude-Code-Game-Studios?style=flat-square&label=%E2%AD%90)
 - [Cline](https://github.com/cline/cline) - An open-source coding agent that runs in the editor and can edit files, run commands and use tools. Confirm the current licence in the repository. ![Stars](https://img.shields.io/github/stars/cline/cline?style=flat-square&label=%E2%AD%90)
 - [Codex CLI](https://github.com/openai/codex) - OpenAI Codex CLI, an open-source command-line coding agent. Confirm the current repository licence and any model-service terms before use. ![Stars](https://img.shields.io/github/stars/openai/codex?style=flat-square&label=%E2%AD%90)
 - [Continue](https://github.com/continuedev/continue) - An open-source IDE extension for inline and chat-based coding assistance with local or hosted models. ![Stars](https://img.shields.io/github/stars/continuedev/continue?style=flat-square&label=%E2%AD%90)
+- [Craft Anything](https://github.com/storytold/craft-anything) - A Rust desktop app, CLI and MCP server that studies a website, desktop or phone app, game or file with inspection tools, then has a coding agent on your computer (Claude Code first) build your own version and checks it against the original. Early alpha. Dual-licensed MIT or Apache-2.0. Also listed in Awesome Craft Creative. ![Stars](https://img.shields.io/github/stars/storytold/craft-anything?style=flat-square&label=%E2%AD%90)
 - [Goose](https://github.com/aaif-goose/goose) - An open-source, local-first coding and task agent originally from Block. The current official repository is aaif-goose/goose (the block/goose path redirects there). ![Stars](https://img.shields.io/github/stars/aaif-goose/goose?style=flat-square&label=%E2%AD%90)
 - [Open Space](https://github.com/Fantomiald/open-space) - A pixel-art desktop office for running several Claude Code sessions at once, with permission prompts, scheduled runs and side-by-side threads. Uses your locally installed Claude Code. ![Stars](https://img.shields.io/github/stars/Fantomiald/open-space?style=flat-square&label=%E2%AD%90)
 - [OpenCode](https://github.com/anomalyco/opencode) - An open-source terminal coding agent. The current official repository is anomalyco/opencode (the sst/opencode path redirects there). ![Stars](https://img.shields.io/github/stars/anomalyco/opencode?style=flat-square&label=%E2%AD%90)
 - [OpenHands](https://github.com/OpenHands/OpenHands) - An open-source software-development agent that can edit repositories, run commands and work through tasks in a sandboxed environment. ![Stars](https://img.shields.io/github/stars/OpenHands/OpenHands?style=flat-square&label=%E2%AD%90)
+
+## Editors
+
+- [Zed](https://github.com/zed-industries/zed) - A high-performance, multiplayer code editor from the creators of Atom and Tree-sitter, for macOS, Linux and Windows. The source is licensed mainly under GPL-3.0-or-later, with Apache-2.0 components where marked, so GitHub shows no single SPDX licence. It is developed by Zed Industries, Inc., a for-profit company. ![Stars](https://img.shields.io/github/stars/zed-industries/zed?style=flat-square&label=%E2%AD%90)
 
 ## Agent bots
 
@@ -109,6 +119,11 @@ pie showData
 - [Khoj](https://github.com/khoj-ai/khoj) - A self-hostable personal AI that can chat with your documents, run automations and connect from a browser or selected messaging channels. Licence is AGPL-3.0, which has network-use source-disclosure obligations. ![Stars](https://img.shields.io/github/stars/khoj-ai/khoj?style=flat-square&label=%E2%AD%90)
 - [Letta](https://github.com/letta-ai/letta) - A platform for stateful agents with long-term memory, formerly MemGPT. The project README may point current development at a companion repository such as letta-ai/letta-code; confirm the source tree you deploy. It can connect to channels such as Slack, Telegram and Discord. ![Stars](https://img.shields.io/github/stars/letta-ai/letta?style=flat-square&label=%E2%AD%90)
 - [OpenClaw](https://github.com/openclaw/openclaw) - A self-hosted personal assistant, formerly known as Moltbot and Clawdbot, that meets you in messaging channels such as Telegram, Discord, Slack and WhatsApp. It is MIT-licensed. Giving an always-on agent access to chats, files or credentials has real security implications; review the project guidance before connecting accounts. ![Stars](https://img.shields.io/github/stars/openclaw/openclaw?style=flat-square&label=%E2%AD%90)
+
+## Agent tools and computer use
+
+- [agent-desktop](https://github.com/vercel-labs/agent-desktop) - A CLI and C library that lets an AI agent see and operate desktop apps on macOS, Windows and Linux through the OS accessibility tree, returning JSON with a ref for each element instead of using screenshots or pixel matching. It has no model inside, and it can also run as an MCP server. Apache-2.0. Its documentation says to treat it like a shell for the signed-in user and to keep action confirmations on. ![Stars](https://img.shields.io/github/stars/vercel-labs/agent-desktop?style=flat-square&label=%E2%AD%90)
+- [Scrapling](https://github.com/D4Vinci/Scrapling) - A Python web-scraping framework that combines HTTP requests, stealth browsers, parsing and concurrent crawling with exports, usable from Python, the terminal, or an AI agent through its MCP server and Agent Skill. BSD-3-Clause. Check each site's terms before scraping it. ![Stars](https://img.shields.io/github/stars/D4Vinci/Scrapling?style=flat-square&label=%E2%AD%90)
 
 ## Workflow automation
 
