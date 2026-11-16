@@ -2,11 +2,11 @@
 
 # Awesome Craft Agents [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of open-source chat apps, coding agents, code editors, self-hosted agent bots, agent tools for computer use and scraping, workflow automation and image-generation UIs.
+> A curated list of open-source chat apps, coding agents, code editors, self-hosted agent bots, agent tools for computer use and scraping, security agents, workflow automation and image-generation UIs.
 
-![Tools](https://img.shields.io/badge/tools-34-6366f1?style=for-the-badge)
-[![Categories](https://img.shields.io/badge/categories-7-0ea5e9?style=for-the-badge)](#contents)
-[![Combined stars](https://img.shields.io/badge/combined_stars-2.73M-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
+![Tools](https://img.shields.io/badge/tools-35-6366f1?style=for-the-badge)
+[![Categories](https://img.shields.io/badge/categories-8-0ea5e9?style=for-the-badge)](#contents)
+[![Combined stars](https://img.shields.io/badge/combined_stars-2.77M-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
 [![Stars](https://img.shields.io/github/stars/EdisonTKPcom/Awesome-Craft-Agents?style=for-the-badge&color=22c55e)](https://github.com/EdisonTKPcom/Awesome-Craft-Agents/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/EdisonTKPcom/Awesome-Craft-Agents?style=for-the-badge&color=ec4899)](https://github.com/EdisonTKPcom/Awesome-Craft-Agents/commits/main)
 
@@ -24,6 +24,7 @@ These tools can look like commercial chat apps, coding assistants or workflow pr
 - [Editors](#editors)
 - [Agent bots](#agent-bots)
 - [Agent tools and computer use](#agent-tools-and-computer-use)
+- [Security agents](#security-agents)
 - [Workflow automation](#workflow-automation)
 - [Image and video generation UIs](#image-and-video-generation-uis)
 - [Related lists](#related-lists)
@@ -34,18 +35,18 @@ These tools can look like commercial chat apps, coding assistants or workflow pr
 
 <table>
 <tr>
-<td align="center"><h2>34</h2>listed projects</td>
-<td align="center"><h2>7</h2>categories</td>
-<td align="center"><h2>2.73M</h2>combined GitHub stars</td>
-<td align="center"><h2>472.6k</h2>combined forks</td>
-<td align="center"><h2>31/34</h2>pushed in the last 30 days</td>
-<td align="center"><h2>5</h2>languages</td>
+<td align="center"><h2>35</h2>listed projects</td>
+<td align="center"><h2>8</h2>categories</td>
+<td align="center"><h2>2.77M</h2>combined GitHub stars</td>
+<td align="center"><h2>478.0k</h2>combined forks</td>
+<td align="center"><h2>32/35</h2>pushed in the last 30 days</td>
+<td align="center"><h2>6</h2>languages</td>
 </tr>
 </table>
 
-**FACT** (snapshot taken 2026-11-16, GitHub API): 34 listed projects, 34 of them on GitHub with public repository statistics. Official documentation and other non-GitHub entries are listed but have no stars, forks or push dates.
+**FACT** (snapshot taken 2026-11-16, GitHub API): 35 listed projects, 35 of them on GitHub with public repository statistics. Official documentation and other non-GitHub entries are listed but have no stars, forks or push dates.
 
-**ESTIMATE**: 2.73M combined GitHub stars and 472.6k combined forks, summed from those API counts on the snapshot date. Live star badges next to GitHub entries may differ.
+**ESTIMATE**: 2.77M combined GitHub stars and 478.0k combined forks, summed from those API counts on the snapshot date. Live star badges next to GitHub entries may differ.
 
 ### 🏆 Leaderboard
 
@@ -74,13 +75,14 @@ pie showData
     "Editors" : 95088
     "Agent bots" : 949322
     "Agent tools and computer use" : 127500
+    "Security agents" : 34220
     "Workflow automation" : 278534
     "Image and video generation UIs" : 237311
 ```
 
 ### Licences
 
-![Apache-2.0](https://img.shields.io/badge/Apache--2.0-12-64748b?style=flat-square) ![MIT](https://img.shields.io/badge/MIT-9-64748b?style=flat-square) ![Custom](https://img.shields.io/badge/Custom-8-64748b?style=flat-square) ![AGPL-3.0](https://img.shields.io/badge/AGPL--3.0-2-64748b?style=flat-square) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-2-64748b?style=flat-square) ![BSD-3-Clause](https://img.shields.io/badge/BSD--3--Clause-1-64748b?style=flat-square)
+![Apache-2.0](https://img.shields.io/badge/Apache--2.0-12-64748b?style=flat-square) ![MIT](https://img.shields.io/badge/MIT-10-64748b?style=flat-square) ![Custom](https://img.shields.io/badge/Custom-8-64748b?style=flat-square) ![AGPL-3.0](https://img.shields.io/badge/AGPL--3.0-2-64748b?style=flat-square) ![GPL-3.0](https://img.shields.io/badge/GPL--3.0-2-64748b?style=flat-square) ![BSD-3-Clause](https://img.shields.io/badge/BSD--3--Clause-1-64748b?style=flat-square)
 
 "Custom" or "None" means GitHub could not match a standard SPDX licence, often because of extra terms or an undeclared licence. Read the project licence before you use it commercially.
 
@@ -124,6 +126,10 @@ pie showData
 
 - [agent-desktop](https://github.com/vercel-labs/agent-desktop) - A CLI and C library that lets an AI agent see and operate desktop apps on macOS, Windows and Linux through the OS accessibility tree, returning JSON with a ref for each element instead of using screenshots or pixel matching. It has no model inside, and it can also run as an MCP server. Apache-2.0. Its documentation says to treat it like a shell for the signed-in user and to keep action confirmations on. ![Stars](https://img.shields.io/github/stars/vercel-labs/agent-desktop?style=flat-square&label=%E2%AD%90)
 - [Scrapling](https://github.com/D4Vinci/Scrapling) - A Python web-scraping framework that combines HTTP requests, stealth browsers, parsing and concurrent crawling with exports, usable from Python, the terminal, or an AI agent through its MCP server and Agent Skill. BSD-3-Clause. Check each site's terms before scraping it. ![Stars](https://img.shields.io/github/stars/D4Vinci/Scrapling?style=flat-square&label=%E2%AD%90)
+
+## Security agents
+
+- [PentAGI](https://github.com/vxcontrol/pentagi) - A self-hosted multi-agent system for autonomous penetration testing. You describe a target and a goal in plain language, and specialised agents plan the work, run security tools inside an isolated Docker sandbox, keep what they learn in PostgreSQL and hand you a report. It works with cloud LLM providers or local models through Ollama or vLLM. The README limits it to authorized testing only. MIT, with an additional EULA.md in the repository; agent profiles, plugins, MCP servers and customer-ready reports are PentAGI Enterprise features. ![Stars](https://img.shields.io/github/stars/vxcontrol/pentagi?style=flat-square&label=%E2%AD%90)
 
 ## Workflow automation
 
