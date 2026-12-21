@@ -158,6 +158,7 @@ pie showData
 - [ComfyUI](https://github.com/Comfy-Org/ComfyUI) - A node-based interface and backend for running diffusion and related image, video or audio workflows on your own GPU. Model checkpoints have their own licences. ![Stars](https://img.shields.io/github/stars/Comfy-Org/ComfyUI?style=flat-square&label=%E2%AD%90)
 - [Fooocus](https://github.com/lllyasviel/Fooocus) - A simplified, local, diffusion-based image-generation UI. Check the repository licence and the licences of any model files you load. ![Stars](https://img.shields.io/github/stars/lllyasviel/Fooocus?style=flat-square&label=%E2%AD%90)
 - [InvokeAI](https://github.com/invoke-ai/InvokeAI) - A self-hosted creative toolkit for running diffusion models, with a professional-oriented UI. Model licences remain separate. ![Stars](https://img.shields.io/github/stars/invoke-ai/InvokeAI?style=flat-square&label=%E2%AD%90)
+- [Nexior](https://github.com/AceDataCloud/Nexior) - Self-hostable workspace for editing reference images and organizing video drafts, with metered generation through the Ace Data Cloud API. ![Stars](https://img.shields.io/github/stars/AceDataCloud/Nexior?style=flat-square&label=%E2%AD%90)
 - [SD.Next](https://github.com/vladmandic/sdnext) - A maintained automatic1111-style web UI for local Stable Diffusion and related models, also known as sdnext. Model licences remain separate. ![Stars](https://img.shields.io/github/stars/vladmandic/sdnext?style=flat-square&label=%E2%AD%90)
 
 ## Related lists
